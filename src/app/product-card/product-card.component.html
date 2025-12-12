@@ -1,0 +1,25 @@
+<section class="product-card product-card--{{ type }}">
+  
+  <app-gallery [images]="images"></app-gallery>
+
+  <div class="product-card__details">
+    <h2 class="product-card__title">{{ title }}</h2>
+
+    <p class="product-card__description">
+      {{ description }}
+    </p>
+
+    <div class="pricing">
+      <span class="pricing__price">{{ price }}</span>
+      <span class="pricing__discount">{{ discount }}</span>
+      <span class="pricing__old-price">{{ oldPrice }}</span>
+    </div>
+
+    <button class="btn btn--primary product-card__cart-btn">
+      Add to Cart
+    </button>
+
+    <app-specs-table [specs]="specs"></app-specs-table>
+  </div>
+
+</section>

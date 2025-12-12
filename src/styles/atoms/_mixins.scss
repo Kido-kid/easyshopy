@@ -1,0 +1,22 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin transition($props...) {
+  transition: $props 0.3s ease;
+}
+
+@mixin card {
+  background: #fff;
+  border-radius: $radius-lg;
+  padding: $space-xl;
+  box-shadow: $shadow-soft;
+}
+
+@mixin responsive($breakpoint) {
+  @if $breakpoint == mobile {
+    @media (max-width: 768px) { @content; }
+  }
+}

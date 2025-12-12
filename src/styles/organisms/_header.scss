@@ -1,0 +1,19 @@
+.header {
+  background: #333;
+  color: $color-text-light;
+  @include flex-center;
+  gap: $space-lg;
+  padding: $space-md;
+  position: fixed;
+  top: 0;
+  width: 100%;
+
+  &__logo {
+    font-size: $font-size-lg;
+  }
+
+  &__nav {
+    display: flex;
+    gap: $space-md;
+  }
+}

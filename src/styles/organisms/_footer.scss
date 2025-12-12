@@ -1,0 +1,19 @@
+@import 'styles/atoms/variables';
+@import 'styles/atoms/mixins';
+
+.footer {
+  background: $color-bg-dark;
+  color: $color-text-light;
+  text-align: center;
+  padding: $space-md;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 5;
+
+  &__text {
+    font-size: $font-size-sm;
+    opacity: 0.9;
+  }
+}

@@ -1,0 +1,47 @@
+@import 'styles/atoms/variables';
+@import 'styles/atoms/mixins';
+@import 'styles/atoms/links';
+
+
+.header {
+  background: #333;
+  color: $color-text-light;
+  @include flex-center;
+  gap: $space-lg;
+  padding: $space-md;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+
+  &__logo {
+    font-size: $font-size-lg;
+    font-weight: bold;
+    cursor: pointer;
+    @include transition(color);
+
+    &:hover {
+      color: red;
+      animation: bulge 5s infinite;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    gap: $space-lg;
+  }
+
+  &__link {
+    @extend .link; // from atoms/_links.scss
+    font-size: 1rem;
+  }
+}
+
+@keyframes bulge {
+  0%   { transform: scale(0.8); }
+  30%  { transform: scale(0.8); color: blue; }
+  50%  { transform: scale(0.8); color: #FFA500; }
+  70%  { transform: scale(0.8); color: orangered; }
+  100% { transform: scale(0.8); }
+}

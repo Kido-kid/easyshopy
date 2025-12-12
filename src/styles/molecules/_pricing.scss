@@ -1,0 +1,31 @@
+
+
+@import 'styles/atoms/variables';
+@import 'styles/atoms/mixins';
+
+.pricing {
+  margin: $space-lg 0;
+  display: flex;
+  align-items: center;
+  gap: $space-sm;
+
+  &__price {
+    font-size: $font-size-lg;
+    font-weight: bold;
+    color: $color-primary;
+  }
+
+  &__discount {
+    background: $color-danger;
+    color: #fff;
+    padding: $space-xs $space-sm;
+    border-radius: $radius-sm;
+    font-size: $font-size-sm;
+  }
+
+  &__old-price {
+    text-decoration: line-through;
+    color: #777;
+    font-size: $font-size-sm;
+  }
+}

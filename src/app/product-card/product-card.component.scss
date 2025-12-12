@@ -1,0 +1,36 @@
+@import 'styles/atoms/variables';
+@import 'styles/atoms/mixins';
+@import 'styles/molecules/pricing';
+@import 'styles/molecules/cards';
+
+.product-card {
+  @include card;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-lg;
+  margin: $space-lg 0;
+
+  &__details {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__title {
+    margin-bottom: $space-sm;
+  }
+
+  &__description {
+    margin: $space-md 0;
+  }
+
+  &__cart-btn {
+    margin: $space-md 0;
+    width: fit-content;
+  }
+}
+
+@include responsive(mobile) {
+  .product-card {
+    grid-template-columns: 1fr;
+  }
+}

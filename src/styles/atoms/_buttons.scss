@@ -1,0 +1,17 @@
+.btn {
+  padding: $space-md $space-lg;
+  border: none;
+  border-radius: $radius-md;
+  font-size: 1rem;
+  @include transition(all);
+
+  &--primary {
+    background: $color-primary;
+    color: #fff;
+
+    &:hover {
+      background: $color-primary-dark;
+      transform: scale(1.05);
+    }
+  }
+}

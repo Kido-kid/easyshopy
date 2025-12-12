@@ -1,0 +1,42 @@
+@import 'styles/atoms/variables';
+@import 'styles/atoms/mixins';
+
+.specs-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: $space-lg;
+
+  &__caption {
+    font-weight: bold;
+    margin-bottom: $space-sm;
+    text-align: left;
+    font-size: $font-size-base;
+  }
+
+  &__header,
+  &__data {
+    border: 1px solid #ddd;
+    padding: $space-sm;
+    font-size: $font-size-sm;
+  }
+
+  &__header {
+    background: #f0f0f0;
+    width: 30%;
+  }
+
+  &__data {
+    color: $color-text-dark;
+  }
+}
+
+@include responsive(mobile) {
+  .specs-table {
+    font-size: $font-size-sm;
+
+    &__header,
+    &__data {
+      padding: $space-xs;
+    }
+  }
+}

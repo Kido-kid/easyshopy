@@ -1,0 +1,29 @@
+// molecules/_cards.scss
+
+@import 'styles/atoms/variables';
+@import 'styles/atoms/mixins';
+
+.card {
+  @include card; 
+  position: relative;
+
+  &--shadow {
+    box-shadow: $shadow-soft;
+  }
+
+  &--bordered {
+    border: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  &__header {
+    margin-bottom: $space-md;
+  }
+
+  &__body {
+    margin-bottom: $space-md;
+  }
+
+  &__footer {
+    margin-top: $space-md;
+  }
+}

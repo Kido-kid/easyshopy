@@ -1,0 +1,9 @@
+.link {
+  text-decoration: none;
+  color: $color-text-light;
+
+  &:hover {
+    color: $color-accent;
+    cursor: pointer;
+  }
+}

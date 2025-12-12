@@ -1,0 +1,12 @@
+
+@function px-to-rem($px, $base: 16px) {
+  @return ($px / $base) * 1rem;
+}
+
+@function tone($color, $amount) {
+  @if ($amount > 0) {
+    @return lighten($color, $amount);
+  } @else {
+    @return darken($color, -$amount);
+  }
+}

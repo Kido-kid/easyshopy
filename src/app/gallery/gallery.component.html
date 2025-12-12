@@ -1,0 +1,16 @@
+<div class="gallery">
+  <div
+    class="gallery__main"
+    [style.background-image]="'url(' + selectedImage + ')'"
+  ></div>
+
+  <div class="gallery__thumbs">
+    <img
+      *ngFor="let img of images"
+      [src]="img"
+      class="gallery__thumb"
+      (click)="selectImage(img)"
+      [class.gallery__thumb--active]="img === selectedImage"
+    />
+  </div>
+</div>
